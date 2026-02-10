@@ -1,0 +1,26 @@
+:root{--bg:#f5f7fb;--card:#fff;--accent:#0078d4}
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:var(--bg);padding:18px}
+.billing-app{display:flex;gap:16px;align-items:flex-start}
+.panel{background:var(--card);padding:14px;border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.categories{width:20%;min-width:160px}
+.items{flex:1;min-width:360px}
+.bill{width:320px}
+h2{margin:0 0 12px 0;font-size:16px}
+#categoryList{list-style:none;padding:0;margin:0}
+#categoryList li{padding:8px;border-radius:6px;margin-bottom:6px;cursor:pointer;border:1px solid #eee}
+#categoryList li.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.card{border:1px solid #eee;border-radius:8px;overflow:hidden;background:#fff;cursor:pointer;display:flex;flex-direction:column}
+.card .img{height:100px;background:#f0f0f0;display:flex;align-items:center;justify-content:center;color:#888;font-size:12px}
+.card .body{padding:8px;flex:1}
+.card .title{font-size:13px;margin:0 0 6px}
+.card .price{font-weight:600;color:#333}
+table{width:100%;border-collapse:collapse}
+th,td{padding:6px 8px;border-bottom:1px solid #f0f0f0;text-align:left}
+tfoot td{font-weight:700;padding-top:8px}
+.qty-input{width:60px}
+.remove-btn{background:#e53935;color:#fff;border:none;padding:4px 8px;border-radius:4px;cursor:pointer}
+
+.checkout-btn{background:var(--accent);color:#fff;border:none;padding:10px 12px;border-radius:6px;cursor:pointer;font-weight:600}
+.checkout-btn:active{transform:translateY(1px)}
